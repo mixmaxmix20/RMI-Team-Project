@@ -18,6 +18,14 @@ Zaprojektowanie i implementacja rozproszonego komunikatora, który pozwala na pr
 3. Przesyłanie struktur za pomocą obiektów DTO implementujących interfejs Serializable.
 4. Możliwość tworzenia pokoi czatu z dużą ilością użytkowników oraz wysyłania prywatnych wiadomości między parą użytkowników.
 
+## Wygląd aplikacji:
+
+### Kanał grupowy:
+![Kanał grupowy](docs/kanal.png)
+
+### Wiadomości prywatne:
+![Wiadomości prywatne](docs/wiadomosc-prywatna.png)
+
 ## Architektura i struktura logiczna:
 ```mermaid
 flowchart TB
