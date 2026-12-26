@@ -1,4 +1,7 @@
 # Komunikator RMI ze Swing GUI
+
+Komunikator tekstowy w Javie, w którym wielu użytkowników może jednocześnie rozmawiać na kanałach grupowych i w wiadomościach prywatnych. Klient z interfejsem w Swingu łączy się z serwerem przez Java RMI, a nowe wiadomości pojawiają się u odbiorców od razu.
+
 ## Autorzy:
 * Maksymilian Haliński
 * Paweł Bernaciak
@@ -7,13 +10,11 @@
 * Maksymilian Haliński - implementacja serwera, sporządzenie dokumentacji
 * Paweł Bernaciak - implementacja Klienta, stworzenie GUI
 
-## Komunikator RMI ze Swing GUI
-
 ## Cel i zakres projektu:
 Zaprojektowanie i implementacja rozproszonego komunikatora, który pozwala na przesyłanie wiadomości w czasie rzeczywistym między wieloma klientami.
 
 ### Przyjęte założenia:
-1. Architektura Klient-Serwer: Serwer przechowuje dane w pamięci i pośredniczy w komunkacji, a klient udostępnia interfejs graficzny.
+1. Architektura Klient-Serwer: Serwer przechowuje dane w pamięci i pośredniczy w komunikacji, a klient udostępnia interfejs graficzny.
 2. Współbieżność: Serwer obsługuje wielu klientów jednocześnie, dbając o brak zakleszczeń i minimalizację sekcji krytycznych.
 3. Przesyłanie struktur za pomocą obiektów DTO implementujących interfejs Serializable.
 4. Możliwość tworzenia pokoi czatu z dużą ilością użytkowników oraz wysyłania prywatnych wiadomości między parą użytkowników.
